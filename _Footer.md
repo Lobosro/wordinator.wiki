@@ -1,0 +1,1 @@
+Wordinator Wiki - Licensed on GPL3 - Copyright (C) 2025
